@@ -1,0 +1,299 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  background-color: black;
+  color: white;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin: auto;
+  padding: 0.5rem;
+  position: sticky;
+  top: 0px;
+  background-color: black;
+  z-index: 333;
+}
+
+.menu-icon {
+  font-size: 1.5rem;
+}
+
+.left,
+.right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.delivery,
+.pickup {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-transform: uppercase;
+  background-color: #1c1816;
+  padding: 0.3rem 1.4rem;
+  border-radius: 5px;
+}
+
+.delivery {
+  border: 2px solid #ea002a;
+}
+
+.bucket {
+  position: relative;
+}
+
+.b-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: black;
+}
+
+.login-btn button {
+  padding: 0.7rem 1rem;
+  color: white;
+  font-weight: bolder;
+  background-color: #ea002a;
+  border: none;
+  border-radius: 5px;
+}
+
+.hero-section {
+  background-image: url("https://www.kfcpakistan.com/images/08873930-3f62-11f0-87c6-c7cd48868ce1-Webbanner_desktop_image-2025-06-02033113.jpg");
+  height: 80vh;
+  background-size: 100% 100%;
+}
+
+.reorder {
+  width: 40%;
+  margin: 1rem auto;
+  border: none;
+  border-radius: 5px;
+  text-transform: uppercase;
+  font-weight: 600;
+  display: block;
+  background-color: #ea002a;
+  color: white;
+  padding: 0.6rem;
+}
+
+.explore {
+  width: 75%;
+  margin: 2rem auto;
+}
+
+.e-cards {
+  margin: 2rem 0;
+  display: flex;
+  gap: 1rem;
+}
+
+.e-card {
+  background-color: #1c1816;
+  border-radius: 50% 50% 3% 50%;
+  text-align: center;
+  padding: 1rem;
+  position: relative;
+  transition: all 0.4s;
+}
+
+.e-card hr {
+  width: 20%;
+  margin: auto;
+  background: #ea002a;
+  height: 3px;
+  border: none;
+  border-radius: 10px;
+}
+
+.e-menu,
+.s-top,
+.d-top {
+  text-transform: uppercase;
+}
+
+.e-menu hr,
+.s-top hr,
+.deals hr {
+  width: 6%;
+  background: #ea002a;
+  height: 3px;
+  border: none;
+  border-radius: 10px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background-color: black;
+  border-radius: 50%;
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+}
+
+.e-card:hover {
+  transform: translateY(-20px);
+}
+
+.sellers {
+  width: 75%;
+  margin: 2rem auto;
+}
+
+.s-bottom {
+  display: flex;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.s-card {
+  background-color: #1c1816;
+  padding: 0 0 1rem 1rem;
+}
+
+.price {
+  background-color: #ea002a;
+  width: 20%;
+  padding: 0.54rem 0.7rem;
+  text-align: right;
+  margin-left: auto;
+  clip-path: polygon(100% 0, 100% 50%, 100% 100%, 0% 100%, 16% 50%, 0% 0%);
+}
+
+.sm {
+  font-size: 0.7rem;
+}
+
+.red-dot {
+  width: 15px;
+  height: 23px;
+  background-color: #ea002a;
+}
+
+.red-dots {
+  display: flex;
+  gap: 0.4rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.deals {
+  width: 75%;
+  margin: 2rem auto;
+}
+
+.d-bottom {
+  display: flex;
+  margin: 2rem 0;
+  gap: 1rem;
+}
+
+.d-card {
+  background-color: #1c1816;
+  padding: 1rem;
+  padding-top: 0;
+  position: relative;
+  border-radius: 10px;
+  box-shadow: rgba(5, 87, 39, 0.5) 0px 30px 60px -12px,
+    rgba(184, 10, 10, 0.3) 0px 18px 36px -18px;
+}
+
+.d-card img {
+  margin-top: -2rem;
+  transition: all 0.4s;
+}
+
+.d-card p {
+  margin: 0.5rem 0;
+}
+
+.add-btn {
+  margin: auto;
+  display: block;
+  margin-bottom: -2rem;
+  padding: 0.5rem;
+  background-color: #ea002a;
+  color: white;
+  border-radius: 5px;
+  border: none;
+  text-transform: capitalize;
+  font-weight: bolder;
+  transition: all 0.4s;
+}
+
+.d-card:hover img {
+  scale: 1.1;
+}
+
+.add-btn:hover {
+  background-color: white;
+
+  transform: translateY(-2px);
+  color: #ea002a;
+  border: 1px solid #ea002a;
+}
+
+.d-card .bi-heart {
+  font-size: 1.5rem;
+  color: #ea002a;
+  position: absolute;
+  right: 5px;
+  top: 10px;
+}
+
+.i-top,
+.i-bottom {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.images {
+  width: 75%;
+  margin: 2rem auto;
+}
+
+.img1,
+.img2,
+.img3,
+.img4 {
+  width: 50%;
+  border-radius: 10px;
+}
+
+.img1 img,
+.img2 img,
+.img3 img,
+.img4 img {
+  border-radius: 10px;
+}
+
+.img4 {
+  background-color: #1c1816;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+}
+
+.explore-btn {
+  padding: 0.7rem 3rem;
+  background-color: #ea002a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  text-transform: uppercase;
+  font-weight: bolder;
+}
